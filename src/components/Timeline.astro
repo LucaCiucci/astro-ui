@@ -104,4 +104,31 @@ const { entries, imageBasePath = '/img/' } = Astro.props;
     float: right;
     object-fit: cover;
   }
+
+  @media (max-width: 760px) {
+    .timeline {
+      padding-left: 0;
+    }
+
+    .timeline::before {
+      top: 1rem;
+      bottom: 1rem;
+      left: 0.4rem;
+    }
+
+    .entry {
+      grid-template-columns: 1fr;
+      gap: 0.4rem;
+    }
+
+    .entry::before {
+      top: 0.85rem;
+      left: calc(0.4rem - 4px);
+    }
+
+    .period {
+      padding: 0.65rem 0 0 1.3rem;
+      text-align: left;
+    }
+  }
 </style>
